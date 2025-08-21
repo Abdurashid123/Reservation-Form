@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Browser</title>
+</head>
+<body>
+  <h1>Reservation Form: By Abdurashid</h1>
+  <form>
+  <label>Name*</label>
+  <input type="text" placeholder="Name"><br><br>
+  <label>Email*</label>  
+  <input type="text" placeholder="Email"><br><br>
+  <label>Room Type</label>
+  <select>
+    <option selected disabled>Select</option>
+    <option value="option1">Guest room</option>
+    <option value="option2">Family room</option>
+    <option value="option3">Junior Suite</option>
+    <option value="option4">Twin room</option>
+    <option value="option5">Suite</option>
+    <option value="option6">Presidential Suites</option>
+    <option value="option7">Deluxe Room</option>
+  </select><br><br>
+  <label>Arrival Date*</label>
+  <input type="date" required><br><br>
+  <label>Departure Date*</label>
+  <input type="date" required><br><br>
+  <label>Number of Guests*</label>
+  <select>
+    <option selected disabled>Select</option>
+    <option value="option1">1</option>
+    <option value="option2">2</option>
+    <option value="option3">3</option>
+    <option value="option4">4</option>
+    <option value="option5">5</option>
+    <option value="option6">6</option>
+    <option value="option7">7</option>
+  </select><br><br>
+  <label>Free Pickup</label>
+  <label><input type="radio" name="pickup" value="yes"> Yes</label>
+  <label><input type="radio" name="pickup" value="no"> No</label><br><br>
+  <label>Flight Number</label>
+  <input type="number" placeholder="Flight Number" required><br><br>
+  <label>Special Requests</label>
+  <textarea cols="50" rows="3" placeholder="type here"></textarea><br><br>
+  <input type="reset"><br><br>
+  <input type="submit">
+</body>
+</html>
